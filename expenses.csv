@@ -1,0 +1,5 @@
+Category,Amount,RunningTotal
+Food ,3000.0,3000.0
+Shopping ,3000.0,6000.0
+movies ,1000.0,7000.0
+Food,3000.0,10000.0
